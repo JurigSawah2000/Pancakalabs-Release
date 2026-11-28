@@ -6,25 +6,32 @@ Semua berkas yang dipublikasikan di repositori ini telah melalui proses kompilas
 
 ---
 
-## 📥 Daftar Installer & Rilis Resmi
+## 📥 Mengunduh Berkas Rilis Terbaru
 
-Unduh berkas instalasi terbaru melalui tabel di bawah ini atau melalui menu **[Releases](../../releases)** di GitHub:
+Untuk mengunduh berkas installer paket versi terbaru dari seluruh aplikasi PancakaLabs, silakan akses melalui:
 
-| Aplikasi | Versi Terbaru | Tipe Berkas | Ukuran | Tautan Unduhan |
-| :--- | :---: | :---: | :---: | :--- |
-| **CBT-GoExa** | `v1.3.3` | `.exe` (Setup) | ~300 MB | [⬇️ Unduh Installer](https://www.mediafire.com/file/jnmekxr95mql455/Ujianku-CBT-Setup-v1.3.3.exe/file) • [GitHub Releases](../../releases) |
-| **KONEKA-LINK** | `v1.2.1` | `.exe` (Setup) | ~50 MB | [⬇️ Unduh Installer](https://www.mediafire.com/file/uw4359x5mxma5y6/KONEKA-LINK_Setup.exe/file) • [GitHub Releases](../../releases) |
-| **TPKS Client** | `v2.1.0` | `.msi` (Setup) | ~150 MB | [⬇️ Unduh Installer](../../releases) |
-| **TPS-DIGITAL** | `v1.3.3` | `.exe` (Setup) | - | *Segera Dirilis* |
-| **Fravio Photobooth** | `v1.0.0` | `.exe` (Setup) | - | *Segera Dirilis* |
+* 🌐 **Pusat Unduhan & Dokumentasi Resmi:** [https://pancakalabs.my.id/unduh](https://pancakalabs.my.id/unduh)
+* 🚀 **Daftar Rilis GitHub (Assets & Changelog):** [GitHub Releases](https://github.com/JurigSawah2000/Pancakalabs-Release/releases)
+
+Setiap halaman rilis menyertakan catatan pembaruan (*Changelog*), tautan berkas instalasi (`.exe`), dan informasi pembaruan versi terbaru.
+
+### 📦 Daftar Rilis Aktif
+
+| Aplikasi | Versi | Direct Download | Halaman Rilis |
+| :--- | :---: | :--- | :--- |
+| **Fravio Photobooth** | `v1.2.0` | [Fravio-Photobooth-Setup-v1.2.0.exe](https://github.com/JurigSawah2000/Pancakalabs-Release/releases/download/FravioPhotobooth/Fravio-Photobooth-Setup-v1.2.0.exe) | [Release](https://github.com/JurigSawah2000/Pancakalabs-Release/releases/tag/FravioPhotobooth) |
+| **Koneka-Link** | `v1.2.1` | [Koneka-Link-Setup.exe](https://github.com/JurigSawah2000/Pancakalabs-Release/releases/download/koneka-link-v1.2.1/Koneka-Link-Setup.exe) | [Release](https://github.com/JurigSawah2000/Pancakalabs-Release/releases/tag/koneka-link-v1.2.1) |
+| **Go-TPS Digital** | `v1.3.4` | [Go-TPS-Digital-Setup-v1.3.4.exe](https://github.com/JurigSawah2000/Pancakalabs-Release/releases/download/Go-TPSDigitalv1.3.4/Go-TPS-Digital-Setup-v1.3.4.exe) | [Release](https://github.com/JurigSawah2000/Pancakalabs-Release/releases/tag/Go-TPSDigitalv1.3.4) |
+| **CBT-GoExa** | `v1.3.3` | [CBT-GoExa-Setup-v1.3.3.exe](https://github.com/JurigSawah2000/Pancakalabs-Release/releases/download/CBTGoExav1.3.3/CBT-GoExa-Setup-v1.3.3.exe) | [Release](https://github.com/JurigSawah2000/Pancakalabs-Release/releases/tag/CBTGoExav1.3.3) |
 
 ---
 
 ## 🛠️ Panduan Pemasangan Umum
 
-1. **Unduh Berkas:** Pilih aplikasi yang dibutuhkan dari tabel di atas atau buka halaman **[Releases](../../releases)**.
-2. **Jalankan Instalasi:** Klik 2x pada file installer (`.exe` atau `.msi`).
-3. **Ikuti Wizard:** Ikuti panduan di layar hingga instalasi selesai. Shortcut akan otomatis dibuat di desktop.
+1. **Unduh Berkas:** Dapatkan berkas installer resmi melalui tabel di atas, tab [Releases](../../releases), atau portal resmi [pancakalabs.my.id](https://pancakalabs.my.id).
+2. **Jalankan Pemasangan:** Klik dua kali pada berkas installer yang telah diunduh.
+3. **Ikuti Wizard Instalasi:** Ikuti panduan wizard pada layar komputer Anda hingga proses pemasangan selesai. Pintasan (*shortcut*) aplikasi akan otomatis dibuat di Desktop dan Start Menu.
+4. **Otentikasi & Lisensi *(Khusus Aplikasi Berlisensi)*:** Jalankan aplikasi, lalu masuk menggunakan akun Google yang telah terdaftar pada portal [pancakalabs.my.id](https://pancakalabs.my.id) untuk mengaktifkan lisensi secara instan. Untuk aplikasi gratis (seperti **Koneka-Link**), aplikasi dapat langsung digunakan tanpa aktivasi lisensi.
 
 ---
 
