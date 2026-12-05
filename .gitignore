@@ -1,0 +1,19 @@
+# Binaries & Archives
+*.exe
+*.msi
+*.zip
+
+# Dependencies & Build
+node_modules/
+.venv/
+venv/
+dist/
+build/
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# .env is intentionally NOT ignored (private repo backup)
